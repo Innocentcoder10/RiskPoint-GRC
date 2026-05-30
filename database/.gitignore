@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+grc.db
+.env
+venv/
+.streamlit/
+.DS_Store

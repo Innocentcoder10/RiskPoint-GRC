@@ -1,0 +1,15 @@
+DATA RETENTION POLICY
+
+The organization shall retain business and customer data only for the duration necessary to satisfy operational, legal, regulatory, and contractual requirements.
+
+Personal information that is no longer required shall be securely deleted or anonymized.
+
+Data retention schedules shall be defined for all major categories of organizational information assets.
+
+Sensitive records scheduled for disposal shall undergo secure destruction procedures to prevent unauthorized recovery.
+
+Backup data shall also follow approved retention and deletion timelines.
+
+The organization shall periodically review retained data to ensure compliance with applicable data protection regulations.
+
+Unauthorized storage or retention of outdated personal information is strictly prohibited.

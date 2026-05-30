@@ -1,0 +1,17 @@
+INCIDENT RESPONSE POLICY
+
+The organization shall maintain a formal incident response process to identify, contain, investigate, and recover from cybersecurity incidents.
+
+Employees must immediately report any suspected phishing attempt, malware infection, unauthorized access, or data breach to the Security Operations Team.
+
+All reported incidents shall be classified based on severity and business impact.
+
+The incident response team shall perform containment activities to minimize operational disruption and prevent further compromise.
+
+Evidence related to incidents must be preserved for forensic investigation and audit purposes.
+
+Critical incidents involving personal or sensitive information shall be escalated to management and regulatory authorities where required.
+
+Post-incident reviews shall be conducted to identify root causes and implement corrective and preventive actions.
+
+Incident response procedures shall be periodically tested through tabletop exercises and simulations.

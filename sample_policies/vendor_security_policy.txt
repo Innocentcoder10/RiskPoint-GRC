@@ -1,0 +1,15 @@
+VENDOR SECURITY POLICY
+
+All third-party vendors with access to organizational systems or customer data must undergo security and compliance assessments before onboarding.
+
+Vendors are required to comply with applicable information security, privacy, and regulatory requirements.
+
+Access provided to vendors shall follow the principle of least privilege and must be periodically reviewed.
+
+Confidentiality agreements and data protection obligations must be established before sharing sensitive information.
+
+Vendors must promptly notify the organization regarding any security incident or data breach impacting organizational information.
+
+The organization reserves the right to conduct periodic audits and security reviews of vendor environments and controls.
+
+Third-party access shall be revoked immediately upon contract termination or completion of services.

@@ -1,0 +1,19 @@
+INFORMATION SECURITY POLICY
+
+The organization is committed to maintaining the confidentiality, integrity, and availability of information assets.
+
+Access to systems and applications shall be granted based on business requirements and approved authorization processes.
+
+Multi-factor authentication (MFA) shall be implemented for privileged and remote access accounts.
+
+Strong password standards including complexity, expiration, and reuse restrictions shall be enforced across enterprise systems.
+
+Sensitive data must be encrypted during storage and transmission using approved encryption standards.
+
+All security incidents and suspicious activities must be reported immediately to the Security Operations Center (SOC).
+
+Security logs shall be continuously monitored to detect unauthorized access attempts and malicious activities.
+
+Periodic vulnerability assessments and security audits shall be conducted to ensure ongoing protection of organizational assets.
+
+Employees are required to complete mandatory cybersecurity awareness training annually.
